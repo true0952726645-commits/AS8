@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ICT12267</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">Dolawat lokpradit</a>
+
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link active" href="#">หน้าแรก</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#services">บริการ</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">เกี่ยวกับเรา</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" data-bs-toggle="modal" data-bs-target="#contactModal">
+ติดต่อเรา
+</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<!-- Banner -->
+<div class="banner">
+
+<div class="container text-center">
+
+<h1>ยินดีต้อนรับสู่ ICT12267</h1>
+
+<p class="fs-4">
+เว็บไซต์เรียนรู้เทคโนโลยีและนวัตกรรม
+</p>
+
+<a href="#services" class="btn btn-light btn-lg mt-3">
+เริ่มต้นใช้งาน
+</a>
+
+</div>
+</div>
+
+
+<!-- Services -->
+<section id="services" class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">บริการของเรา</h2>
+
+<p class="text-muted">
+เลือกบริการที่เหมาะกับคุณจากทีมงานมืออาชีพ
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<!-- Card 1 -->
+<div class="col-md-4">
+
+<div class="card h-100 shadow">
+
+<img src="https://cdn.pixabay.com/photo/2025/10/05/07/11/candles-9874140_960_720.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5 class="card-title">
+ไกด์นำเที่ยว
+</h5>
+
+<p class="card-text">
+บริการนำเที่ยวในสถานที่ท่องเที่ยวชื่อดัง
+</p>
+
+<a href="#" class="btn btn-primary">
+ดูเพิ่มเติม
+</a>
+
+</div>
+</div>
+
+</div>
+
+
+<!-- Card 2 -->
+<div class="col-md-4">
+
+<div class="card h-100 shadow">
+
+<img src="https://cdn.pixabay.com/photo/2022/04/21/06/44/louvre-7146800_1280.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5 class="card-title">
+รับถ่ายภาพ
+</h5>
+
+<p class="card-text">
+ช่างภาพมืออาชีพ
+</p>
+
+<a href="#" class="btn btn-primary">
+ดูเพิ่มเติม
+</a>
+
+</div>
+</div>
+
+</div>
+
+
+<!-- Card 3 -->
+<div class="col-md-4">
+
+<div class="card h-100 shadow">
+
+<img src="https://images.unsplash.com/photo-1496317899792-9d7dbcd928a1" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5 class="card-title">
+ตกแต่งรูปภาพ
+</h5>
+
+<p class="card-text">
+ปรับแต่งรูปภาพให้สวยงาม
+</p>
+
+<a href="#" class="btn btn-primary">
+ดูเพิ่มเติม
+</a>
+
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- About -->
+<section id="about" class="bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">
+เกี่ยวกับเรา
+</h2>
+
+<p class="text-muted">
+ทีมงานผู้เชี่ยวชาญด้านการท่องเที่ยวและการถ่ายภาพ
+</p>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- Contact Modal -->
+<div class="modal fade" id="contactModal">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">
+ติดต่อเรา
+</h5>
+
+<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+
+<div class="modal-body">
+
+<form>
+
+<div class="mb-3">
+<label class="form-label">ชื่อ</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">อีเมล</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">ข้อความ</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+</form>
+
+</div>
+
+
+<div class="modal-footer">
+
+<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+ยกเลิก
+</button>
+
+<button type="button" class="btn btn-primary">
+ตกลง
+</button>
+
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- Footer -->
+<footer class="footer-dark">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+
+<h5 class="fw-bold">ข้อมูลติดต่อ</h5>
+
+<p>📍 123 ถนนวิทยาการ แขวงบางเขน เขตบางเขน กรุงเทพฯ 10220</p>
+
+<p>📞 โทร: 062-791-5593</p>
+
+<p>✉️ อีเมล: dolawat.lok@spumail.net</p>
+
+</div>
+
+
+<div class="col-md-4 mb-4">
+
+<h5 class="fw-bold">เมนูด่วน</h5>
+
+<ul class="list-unstyled">
+
+<li><a href="#services">บริการของเรา</a></li>
+
+<li><a href="#about">เกี่ยวกับเรา</a></li>
+
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#contactModal">ติดต่อเรา</a></li>
+
+</ul>
+
+</div>
+
+
+<div class="col-md-4 mb-4">
+
+  <h5 class="fw-bold">ติดตามเรา</h5>
+
+  <a href="#" class="social"><i class="fab fa-facebook"></i></a>
+  <a href="#" class="social"><i class="fab fa-instagram"></i></a>
+  <a href="#" class="social"><i class="fab fa-twitter"></i></a>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+<p class="mb-0">
+© 2026 ICT12267. All rights reserved.
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- Bootstrap Script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

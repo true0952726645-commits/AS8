@@ -1,0 +1,80 @@
+/* ป้องกัน Navbar บังเนื้อหา */
+
+body{
+  padding-top:70px;
+  }
+  
+  
+  /* Banner */
+  
+  .banner{
+  
+  background-image:url('เมือง.jpg');
+  
+  background-size:cover;
+  background-position:center;
+  
+  height:400px;
+  
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  
+  color:white;
+  
+  text-align:center;
+  
+  text-shadow:2px 2px 5px rgba(0,0,0,0.6);
+  
+  }
+  
+  .banner h1{
+  
+  font-size:3rem;
+  font-weight:bold;
+  
+  }
+  
+  
+  /* Section spacing */
+  
+  section{
+  padding:60px 0;
+  }
+  
+  
+  /* Footer */
+  
+  .footer-dark{
+  background:#1f2933;
+  color:white;
+  padding:50px 0 20px;
+  }
+  
+  .footer-dark a{
+  color:#9ec5ff;
+  text-decoration:none;
+  }
+  
+  .footer-dark a:hover{
+  text-decoration:underline;
+  }
+  
+  .footer-dark .social{
+  font-size:24px;
+  margin-right:10px;
+  }
+  
+  .footer-dark hr{
+  border-color:#555;
+  margin-top:30px;
+  }
+  .social{
+    font-size:32px;
+    margin-right:15px;
+    color:white;
+    }
+    
+    .social:hover{
+    color:#0d6efd;
+    }
